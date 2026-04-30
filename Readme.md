@@ -92,4 +92,4 @@ ProjectDiabetes/
 
 ## 👤 Author
 
-**Sevil Funda Polat**
+**Dr.Sevil Funda Polat**
