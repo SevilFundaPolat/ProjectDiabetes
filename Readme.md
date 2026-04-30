@@ -1,38 +1,39 @@
 # 🧠 DiaPredict – Interpretable Diabetes Risk Prediction
 
-A machine learning project focused on predicting diabetes risk using healthcare data, with a strong emphasis on **model interpretability and real-world clinical relevance**.
+An end-to-end machine learning project for predicting diabetes risk from structured healthcare data, with a strong emphasis on **interpretability, robustness, and clinical relevance**.
 
 ---
 
 ## 🚀 Problem Statement
 
-Early detection of diabetes is critical for preventing long-term complications.
-This project aims to build a predictive model that not only performs well but is also **interpretable and clinically meaningful**.
+Early identification of individuals at risk of diabetes is essential for preventing long-term complications and improving health outcomes.
+
+This project aims to develop a predictive model that not only achieves strong performance but also provides **transparent and clinically meaningful insights** to support decision-making.
 
 ---
 
 ## 📊 Dataset
 
 * Synthetic healthcare dataset (privacy-preserving)
-* Includes demographic and lifestyle features
-* Train/test split applied
+* Includes demographic, lifestyle, and clinical features
+* Designed to reflect realistic patterns in patient data
 
 ---
 
-## ⚙️ Approach
+## ⚙️ Methodology
 
 * Exploratory Data Analysis (EDA)
-* Feature engineering on health indicators
-* Handling class imbalance using weighted learning
-* Model tuning with **RandomizedSearchCV**
+* Clinically-informed feature engineering
+* Handling class imbalance via cost-sensitive learning
+* Hyperparameter optimization using **RandomizedSearchCV**
 
 ---
 
 ## 🤖 Models
 
-* Logistic Regression
+* Logistic Regression (baseline)
 * XGBoost (best performing model)
-* Ensemble approaches
+* Ensemble approaches for performance improvement
 
 ---
 
@@ -44,28 +45,27 @@ This project aims to build a predictive model that not only performs well but is
 | PR-AUC  | 0.81  |
 | Recall  | 0.81  |
 
-> Recall was prioritized to reduce false negatives in a healthcare context.
+> The model was optimized to prioritize recall, reducing false negatives and improving identification of high-risk individuals.
 
 ---
 
 ## 🔍 Interpretability (SHAP)
 
-* Physical activity → strongest predictor
-* Family history & age → significant factors
-* SHAP used for:
+Model interpretability was analyzed using SHAP:
 
-  * Global feature importance
-  * Local explanation of predictions
+* Physical activity identified as the strongest predictor
+* Family history and age showed significant impact
+* Both global and local explanations were evaluated
 
 ---
 
-## 🧠 Key Insight
+## 🧠 Key Insights
 
-This project demonstrates how machine learning can be applied responsibly in healthcare by balancing:
+This project highlights how machine learning can be applied responsibly in healthcare by balancing:
 
-* Performance
-* Interpretability
-* Clinical impact
+* Predictive performance
+* Model interpretability
+* Real-world clinical impact
 
 ---
 
@@ -74,22 +74,22 @@ This project demonstrates how machine learning can be applied responsibly in hea
 ```
 ProjectDiabetes/
 │
-├── notebooks/
-├── data/
-├── models/
+├── notebooks/   # Model development and experiments
+├── data/        # Dataset files
+├── models/      # Trained models
 └── README.md
 ```
 
 ---
 
-## 📌 Future Improvements
+## 📌 Future Work
 
-* Real-world dataset integration
-* Deployment as a web app
-* Model explainability dashboard
+* Integration with real-world clinical datasets
+* Deployment as an interactive web application
+* Development of an explainability dashboard
 
 ---
 
 ## 👤 Author
 
-Sevil Funda Polat
+**Sevil Funda Polat**
