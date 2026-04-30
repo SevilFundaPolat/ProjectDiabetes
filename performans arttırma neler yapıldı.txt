@@ -1,0 +1,24 @@
+🎓 Hocaya sözlü anlatım (kısa & net)
+
+“Bu çalışmada derin öğrenme yerine, tabular klinik veriler için daha uygun olan XGBoost modeli kullanıldı.
+Veri seti dengesiz olduğu için model performansı recall metriği üzerinden optimize edildi.
+Hyperparameter tuning RandomizedSearchCV ile yapıldı ve en iyi model test setinde ROC-AUC 0.72, PR-AUC 0.81 elde etti.
+Karar eşiği 0.4’e düşürülerek pozitif sınıf recall’ı %81’e çıkarıldı ve yanlış negatifler önemli ölçüde azaltıldı.”
+
+📝 Rapor / Ödev için yazı (bir tık akademik)
+
+“Bu çalışmada diyabet tahmini problemi için, tabular veri üzerinde yüksek performans gösteren XGBoost sınıflandırıcı kullanılmıştır.
+Sınıf dengesizliği problemi scale_pos_weight parametresi ile ele alınmış, model hiperparametreleri RandomizedSearchCV yöntemiyle optimize edilmiştir.
+Model değerlendirmesinde ROC-AUC ve PR-AUC metrikleri kullanılmış, ayrıca klinik açıdan kritik olan yanlış negatifleri azaltmak amacıyla karar eşiği 0.4 olarak belirlenmiştir.
+Nihai model test setinde %81 recall değerine ulaşmıştır.”
+
+❓ “Neden deep learning değil?” diye sorarlarsa
+
+Hazır cevap:
+
+“Veri tabular yapıda ve örnek sayısı sınırlı olduğu için deep learning yerine XGBoost tercih edilmiştir.
+XGBoost bu tür verilerde daha iyi genelleme yapabilmekte ve sonuçların yorumlanabilirliğini sağlamaktadır.”
+
+🧠 Tek cümlelik ALTIN özet
+
+“Bu model CNN veya deep learning değil; tabular klinik veriler için optimize edilmiş bir XGBoost sınıflandırıcıdır.”
